@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vipin Siriah | Staff Data Scientist & AI Engineer</title>
+  <meta name="description" content="Vipin Siriah is a Staff Data Scientist and AI Engineer with 12+ years of experience in Generative AI, RAG, machine learning, NLP, recommendation, pricing, data engineering and production ML systems.">
+  <meta name="theme-color" content="#16324f">
+  <style>
+    :root {
+      --navy: #16324f;
+      --blue: #2d6f9f;
+      --ink: #1f2933;
+      --muted: #586875;
+      --line: #dbe4ea;
+      --soft: #f5f8fa;
+      --white: #ffffff;
+      --max: 1120px;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus { left: 16px; top: 16px; background: #fff; padding: 10px 14px; z-index: 1000; border: 1px solid var(--line); }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      text-decoration: none;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -.02em;
+    }
+
+    .nav-links { display: flex; gap: 22px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: .92rem; font-weight: 650; }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-links .resume-link { color: #fff; background: var(--navy); padding: 9px 14px; border-radius: 8px; }
+    .menu-button { display: none; border: 0; background: none; font-size: 1.35rem; color: var(--navy); }
+
+    .hero {
+      padding: 72px 0 58px;
+      background: linear-gradient(180deg, #f7fafc 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 220px;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--blue);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--navy);
+      font-size: clamp(2.45rem, 5vw, 4.1rem);
+      line-height: 1.06;
+      letter-spacing: -.045em;
+    }
+
+    .role-line {
+      margin: 12px 0 0;
+      color: var(--blue);
+      font-size: 1.18rem;
+      font-weight: 750;
+    }
+
+    .hero-summary {
+      max-width: 790px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--navy);
+      text-decoration: none;
+      font-weight: 750;
+      font-size: .92rem;
+    }
+    .button.primary { background: var(--navy); color: #fff; }
+    .button.secondary { background: #fff; color: var(--navy); }
+
+    .portrait-wrap {
+      background: #fff;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(22,50,79,.08);
+    }
+    .portrait { width: 200px; height: 200px; object-fit: cover; border-radius: 12px; }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      margin-top: 36px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .fact { padding: 18px 20px; border-right: 1px solid var(--line); }
+    .fact:last-child { border-right: 0; }
+    .fact-label { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 750; }
+    .fact-value { color: var(--navy); margin-top: 5px; font-weight: 800; }
+
+    section { padding: 76px 0; }
+    section.alt { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .section-heading { max-width: 760px; margin-bottom: 34px; }
+    .section-kicker { margin: 0 0 6px; color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    h2 { margin: 0; color: var(--navy); font-size: clamp(1.85rem, 3vw, 2.55rem); line-height: 1.2; letter-spacing: -.025em; }
+    .section-intro { margin: 12px 0 0; color: var(--muted); }
+
+    .expertise-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .expertise-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .expertise-card h3 { margin: 0 0 8px; color: var(--navy); font-size: 1.02rem; }
+    .expertise-card p { margin: 0; color: var(--muted); font-size: .91rem; }
+
+    .experience-card {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 30px;
+      padding: 28px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+    .experience-meta h3 { margin: 0; color: var(--navy); font-size: 1.25rem; }
+    .company { margin: 4px 0 0; font-weight: 800; color: var(--blue); }
+    .dates, .location { margin: 3px 0 0; color: var(--muted); font-size: .9rem; }
+    .experience-body p { margin-top: 0; }
+    .experience-body ul { margin: 14px 0 0; padding-left: 20px; }
+    .experience-body li { margin: 8px 0; }
+
+    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .project-tag { display: inline-block; color: var(--blue); background: #edf5fa; border: 1px solid #d8e8f2; border-radius: 999px; padding: 4px 9px; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+    .project-card h3 { margin: 14px 0 8px; color: var(--navy); font-size: 1.18rem; line-height: 1.3; }
+    .project-card p { margin: 0; color: var(--muted); }
+    .project-card ul { padding-left: 20px; margin: 16px 0; }
+    .project-card li { margin: 7px 0; font-size: .92rem; }
+    .technology { padding-top: 14px; border-top: 1px solid var(--line); color: #425a6d; font-size: .82rem; font-weight: 700; }
+
+    .career-list { border-left: 2px solid var(--line); margin-left: 8px; }
+    .career-item { position: relative; padding: 0 0 30px 30px; }
+    .career-item:last-child { padding-bottom: 0; }
+    .career-item::before { content: ""; position: absolute; left: -8px; top: 5px; width: 12px; height: 12px; background: var(--blue); border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px var(--line); }
+    .career-item h3 { margin: 0; color: var(--navy); font-size: 1.06rem; }
+    .career-item .career-date { color: var(--blue); font-weight: 750; font-size: .84rem; }
+    .career-item p { margin: 6px 0 0; color: var(--muted); }
+
+    .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .skill-group { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; background: #fff; }
+    .skill-group h3 { margin: 0 0 10px; color: var(--navy); font-size: 1rem; }
+    .skill-group p { margin: 0; color: var(--muted); font-size: .92rem; }
+
+    .education-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .education-card { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .education-card h3 { margin: 0; color: var(--navy); font-size: 1.02rem; }
+    .education-card p { margin: 7px 0 0; color: var(--muted); }
+
+    .contact {
+      background: var(--navy);
+      color: #fff;
+      padding: 58px 0;
+    }
+    .contact-grid { display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; }
+    .contact h2 { color: #fff; }
+    .contact p { color: #d6e1e9; margin-bottom: 0; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+    .contact-links a { color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.35); border-radius: 8px; padding: 10px 13px; font-weight: 700; font-size: .9rem; }
+
+    footer { padding: 22px 0; background: #10263a; color: #c6d2db; font-size: .84rem; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr 170px; gap: 34px; }
+      .portrait { width: 150px; height: 150px; }
+      .facts, .expertise-grid { grid-template-columns: repeat(2, 1fr); }
+      .fact:nth-child(2) { border-right: 0; }
+      .fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .experience-card { grid-template-columns: 1fr; gap: 16px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-links { justify-content: flex-start; }
+    }
+
+    @media (max-width: 720px) {
+      .menu-button { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 20px;
+        right: 20px;
+        padding: 16px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        box-shadow: 0 12px 30px rgba(22,50,79,.12);
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .nav-links.open { display: flex; }
+      .hero { padding-top: 48px; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .portrait-wrap { width: 142px; order: -1; }
+      .portrait { width: 120px; height: 120px; }
+      .projects-grid, .skills-grid, .education-grid { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+    }
+
+    @media (max-width: 520px) {
+      .container { width: min(var(--max), calc(100% - 26px)); }
+      h1 { font-size: 2.45rem; }
+      .facts, .expertise-grid { grid-template-columns: 1fr; }
+      .fact { border-right: 0; border-bottom: 1px solid var(--line); }
+      .fact:last-child { border-bottom: 0; }
+      .expertise-card, .project-card, .experience-card, .skill-group, .education-card { padding: 20px; }
+    }
+
+    @media print {
+      header, .hero-actions, .contact, footer { display: none !important; }
+      body { color: #000; }
+      .hero, section, section.alt { padding: 26px 0; background: #fff; border: 0; }
+      .portrait-wrap { box-shadow: none; }
+      .expertise-card, .project-card, .experience-card, .skill-group, .education-card { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">Vipin Siriah</a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#summary">Summary</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="resume-link" href="Vipin_Siriah_Resume_2026.pdf">Download resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Staff Data Scientist · AI Engineer</p>
+            <h1>Vipin Siriah</h1>
+            <p class="role-line">Generative AI Architect | Applied Machine Learning Leader</p>
+            <p class="hero-summary">
+              Staff Data Scientist at Fareportal with 12+ years of experience building production Generative AI, RAG, NLP, recommendation, pricing and data-engineering solutions. I combine hands-on model development with system architecture, stakeholder leadership, experimentation and scalable deployment.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="Vipin_Siriah_Resume_2026.pdf">Download PDF resume</a>
+              <a class="button secondary" href="mailto:siriah.vipin@gmail.com">Email me</a>
+              <a class="button secondary" href="https://linkedin.com/in/vipin-siriah-177a9834">LinkedIn</a>
+            </div>
+          </div>
+          <div class="portrait-wrap">
+            <img class="portrait" src="assets/vipin-siriah.png" alt="Professional headshot of Vipin Siriah">
+          </div>
+        </div>
+
+        <div class="facts" aria-label="Professional overview">
+          <div class="fact"><div class="fact-label">Current role</div><div class="fact-value">Staff Data Scientist, Fareportal</div></div>
+          <div class="fact"><div class="fact-label">Experience</div><div class="fact-value">12+ years in AI, ML and software</div></div>
+          <div class="fact"><div class="fact-label">Primary focus</div><div class="fact-value">GenAI, RAG, NLP and ML products</div></div>
+          <div class="fact"><div class="fact-label">Location</div><div class="fact-value">Remote, India</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="summary">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Professional summary</p>
+          <h2>What I bring to an AI or data-science leadership role</h2>
+          <p class="section-intro">Recruiter-relevant strengths: production delivery, recent GenAI work, business impact, system scale, stakeholder ownership and a broad technical foundation.</p>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="expertise-card">
+            <h3>Generative AI & RAG</h3>
+            <p>Hybrid retrieval, multi-index search, metadata filters, reranking, structured outputs, grounding, citations, guardrails and evaluation.</p>
+          </article>
+          <article class="expertise-card">
+            <h3>Applied Machine Learning</h3>
+            <p>Recommendation, ranking, pricing, risk modeling, reinforcement learning, NLP, deep learning and controlled experimentation.</p>
+          </article>
+          <article class="expertise-card">
+            <h3>Data Engineering & MLOps</h3>
+            <p>PySpark, Airflow, ETL/ELT, SQL, HDFS, FastAPI, MLflow, Docker, Kubernetes, AWS and production monitoring.</p>
+          </article>
+          <article class="expertise-card">
+            <h3>Architecture & Delivery</h3>
+            <p>Stakeholder discovery, solution design, human-in-the-loop controls, measurable success criteria and end-to-end production ownership.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Current experience</p>
+          <h2>Staff Data Scientist at Fareportal</h2>
+          <p class="section-intro">Leading and delivering AI/ML initiatives across travel search, customer operations, quality, compliance, recommendations, pricing and experimentation.</p>
+        </div>
+
+        <article class="experience-card">
+          <div class="experience-meta">
+            <h3>Staff Data Scientist</h3>
+            <p class="company">Fareportal</p>
+            <p class="dates">August 2022 – Present</p>
+            <p class="location">Remote, India</p>
+          </div>
+          <div class="experience-body">
+            <p>Own the technical design and delivery of production AI and machine-learning products, working with business, product, data and engineering stakeholders from problem discovery through rollout and measurement.</p>
+            <ul>
+              <li>Built production GenAI and speech-analytics platforms with retrieval, NLP, evaluation, logging and human-review workflows.</li>
+              <li>Developed recommendation, ranking and pricing systems across flights, hotels, cars and ancillary products.</li>
+              <li>Standardized scalable inference and data pipelines using FastAPI, Redis, ONNX, PySpark and Airflow.</li>
+              <li>Contributed to reusable experimentation, MLflow governance, monitoring and production-improvement roadmaps.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Selected recent projects</p>
+          <h2>Work most relevant to AI Engineer and Staff Data Scientist roles</h2>
+          <p class="section-intro">Each project shows the problem, technical scope and measurable outcome without separating metrics from their business context.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="project-tag">Speech AI · NLP</span>
+            <h3>Enterprise Call Analytics & QA Intelligence Platform</h3>
+            <p>Production analytics for customer-service calls, supporting quality, compliance and agent-performance workflows.</p>
+            <ul>
+              <li>Implemented transcription, speaker-level analysis, summaries, sentiment and conversation intelligence using Gemini API and in-house RoBERTa models.</li>
+              <li>Added keyword and critical-phrase attribution to determine whether statements were spoken by the customer or the agent.</li>
+              <li>Designed distributed batch processing, retries, logging, model evaluation and human-review workflows.</li>
+              <li>Improved QA intervention targeting by 28%, helping reviewers focus on higher-risk interactions.</li>
+            </ul>
+            <div class="technology">Gemini API · RoBERTa · Hugging Face · PyTorch · Python · PySpark · Airflow · FastAPI · SQL</div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-tag">Generative AI · RAG</span>
+            <h3>Conversational Airline Policy Assistant</h3>
+            <p>Grounded support assistant over airline policies, ancillary documents, PDFs, FAQs and structured support content.</p>
+            <ul>
+              <li>Built multi-index dense and sparse retrieval with metadata filtering, query rewriting, structure-aware chunking and deduplication.</li>
+              <li>Used cross-encoder reranking, Pydantic schemas, confidence-based abstention, citations and prompt guardrails.</li>
+              <li>Created offline evaluation for retrieval recall, precision and citation correctness.</li>
+              <li>Improved CSAT by 21% and reduced average resolution time by 38% versus the previous support process.</li>
+            </ul>
+            <div class="technology">Python · FastAPI · LangChain · Pinecone · Hybrid Retrieval · Cross-Encoder Reranking · Pydantic · LLM APIs</div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-tag">Recommendation · Ranking</span>
+            <h3>Travel Recommender Systems</h3>
+            <p>Personalized recommendations across flights, hotels, cars and ancillary products.</p>
+            <ul>
+              <li>Developed propensity, learning-to-rank and multi-armed-bandit approaches using XGBoost, XGBRanker and LightGBM.</li>
+              <li>Evaluated quality through MRR, NDCG, conversion and revenue-per-visitor metrics.</li>
+              <li>Validated product impact through A/B testing and deployed low-latency inference using FastAPI, Redis and ONNX.</li>
+              <li>Reduced serving latency by 35% while supporting scalable production use.</li>
+            </ul>
+            <div class="technology">Python · XGBoost · XGBRanker · LightGBM · MAB · ONNX · FastAPI · Redis</div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-tag">Pricing · Risk Modeling</span>
+            <h3>Risk-Based Cancellation Product Pricing</h3>
+            <p>Contextual premium pricing for a cancellation-protection product using estimated probability and financial loss.</p>
+            <ul>
+              <li>Built cancellation-probability and loss models to estimate value at risk for each booking context.</li>
+              <li>Exposed model decisions through scalable FastAPI services on AWS.</li>
+              <li>Increased product attach rate by 12% and ancillary revenue by 18%.</li>
+            </ul>
+            <div class="technology">Python · SQL · Scikit-learn · FastAPI · AWS</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="career">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Career history</p>
+          <h2>Progression across data science, AI and software engineering</h2>
+        </div>
+
+        <div class="career-list">
+          <div class="career-item">
+            <div class="career-date">April 2021 – August 2022</div>
+            <h3>Lead Data Scientist · MakeMyTrip</h3>
+            <p>Built deep-learning and reinforcement-learning models for dynamic flight discounting, serving roughly 20 million daily requests at low latency, and modernized DS APIs with FastAPI, gRPC, Protobuf and asynchronous patterns.</p>
+          </div>
+          <div class="career-item">
+            <div class="career-date">November 2020 – April 2021</div>
+            <h3>Senior Data Scientist · Xoriant</h3>
+            <p>Delivered enterprise machine-learning solutions spanning modeling, APIs, production engineering and stakeholder communication.</p>
+          </div>
+          <div class="career-item">
+            <div class="career-date">September 2019 – November 2020</div>
+            <h3>Data Scientist II · Wipro Digital</h3>
+            <p>Developed automated media-monitoring, audio/text classification and deep-learning revenue-forecasting solutions.</p>
+          </div>
+          <div class="career-item">
+            <div class="career-date">June 2014 – September 2019</div>
+            <h3>Data Scientist · Tata Consultancy Services</h3>
+            <p>Worked across clinical NLP, pharmacovigilance extraction, insurance optimization, summarization, cognitive search, lead scoring and enterprise application development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Technical skills</p>
+          <h2>Tools and methods used in production work</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Generative AI & Retrieval</h3>
+            <p>RAG, LangChain, LLM APIs, prompt engineering, structured outputs, Pinecone, dense and sparse retrieval, BM25, metadata filtering, query rewriting, embeddings, reranking, grounding, citations and hallucination mitigation.</p>
+          </div>
+          <div class="skill-group">
+            <h3>Machine Learning & NLP</h3>
+            <p>XGBoost, LightGBM, deep learning, CNN, LSTM, ranking, recommendation, reinforcement learning, multi-armed bandits, forecasting, RoBERTa, Hugging Face, spaCy, NER and sentiment analysis.</p>
+          </div>
+          <div class="skill-group">
+            <h3>Software Engineering & MLOps</h3>
+            <p>Python, FastAPI, Flask, Falcon, REST, gRPC, Redis, Kafka, Docker, Kubernetes, ONNX, MLflow, Kubeflow, AWS, API design, deployment and model monitoring.</p>
+          </div>
+          <div class="skill-group">
+            <h3>Data Engineering & Platforms</h3>
+            <p>PySpark, ETL/ELT, Airflow DAGs, HDFS, SQL, Pandas, distributed batch processing, partitioning, data quality, pipeline monitoring, Oracle, MySQL, MongoDB and Elasticsearch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Education & recognition</p>
+          <h2>Academic background and selected achievements</h2>
+        </div>
+        <div class="education-grid">
+          <div class="education-card">
+            <h3>Post Graduate Program in Management</h3>
+            <p>Great Lakes Institute of Management, Chennai · 2017–2018 · 3.14/4</p>
+          </div>
+          <div class="education-card">
+            <h3>Bachelor of Engineering</h3>
+            <p>G.H. Raisoni College of Engineering · 2010–2014 · 8.50/10</p>
+          </div>
+          <div class="education-card">
+            <h3>Selected coursework</h3>
+            <p>Generative AI with Large Language Models, Neural Networks and Deep Learning, Sequence Models and NLP, and related deep-learning specialization coursework.</p>
+          </div>
+          <div class="education-card">
+            <h3>Selected achievements</h3>
+            <p>Top-10 Skillenza WhatTheHack, NMIMS SAS Datathon finalist and OpenSoft IIT-KGP finalist.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker" style="color:#9ec8e4">Contact</p>
+          <h2>Discuss AI engineering, applied ML or data-science leadership roles</h2>
+          <p>Remote, India · English and Hindi</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:siriah.vipin@gmail.com">siriah.vipin@gmail.com</a>
+          <a href="tel:+919244560198">+91 9244560198</a>
+          <a href="https://linkedin.com/in/vipin-siriah-177a9834">LinkedIn</a>
+          <a href="Vipin_Siriah_Resume_2026.docx">Editable DOCX</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="year">2026</span> Vipin Siriah</span>
+      <span>Staff Data Scientist · AI Engineer · Generative AI Architect</span>
+    </div>
+  </footer>
+
+  <script>
+    const button = document.querySelector('.menu-button');
+    const links = document.querySelector('.nav-links');
+    button.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(open));
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => links.classList.remove('open'));
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
